@@ -1,5 +1,7 @@
 ## How to Use
 
+Note: we are *required* to use 2 MacBooks; I wrote a much simpler version for 1 MacBook but we're not allowed to use that.
+
 ### Step 1 — Calibrate
 > [!NOTE]
 > Calibration only needs to be repeated if the projectors are moved/rotated/zoomed/etc.
