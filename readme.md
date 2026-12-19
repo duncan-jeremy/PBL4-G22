@@ -8,12 +8,12 @@ Run the following commands on the respective MacBooks.
 
 **Left MacBook:**
 ```bash
-uv run --with opencv-python --with screeninfo python startprojector.py --calibrate
+uv run --with opencv-python python startprojector.py --calibrate
 ```
 
 **Right MacBook:**
 ```bash
-uv run --with opencv-python --with screeninfo python startprojector.py --pattern
+uv run --with opencv-python python startprojector.py --pattern
 ```
 
 Follow the on-screen prompts:
@@ -30,10 +30,10 @@ Follow the on-screen prompts:
 
 **Left MacBook:**
 ```bash
-uv run --with opencv-python --with screeninfo python startprojector.py -left image.jpg
+uv run --with opencv-python python startprojector.py -left image.jpg
 ```
 
 **Right MacBook:**
 ```bash
-uv run --with opencv-python --with screeninfo python startprojector.py -right image.jpg
+uv run --with opencv-python python startprojector.py -right image.jpg
 ```
