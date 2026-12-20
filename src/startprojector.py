@@ -375,7 +375,7 @@ class Calibration:
 
         #verify that the rectangle lies entirely inside the right projection
         for point in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
-            if cv2.pointPolygonTest(right_projection_rectangle, point, True) < -0.01:
+            if cv2.pointPolygonTest(right_projection_corners, point, True) < -0.01:
                 raise ValueError("Projector angle too large; reposition and retry")
 
         #calculate combined image dimensions and overlap
